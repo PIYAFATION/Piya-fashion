@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <div class="logo">
+  <img src="piya-logo.png"
+       alt="PIYA FASHION">
+  </div>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0F3D2E">
@@ -29,9 +33,12 @@ h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700}
 /* Header */
 header{position:sticky;top:0;z-index:50;background:var(--green);color:var(--white);border-bottom:2px solid var(--gold)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:62px;gap:8px}
-.logo{img src="piya-logo.png"
-     alt="PIYA FASHION"
-     class="site-logo";font-size:1.45rem;font-weight:700;letter-spacing:.06em;color:var(--gold2);white-space:nowrap}
+.logo{logo img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  display: block;
+};font-size:1.45rem;font-weight:700;letter-spacing:.06em;color:var(--gold2);white-space:nowrap}
 .logo small{display:block;font-family:var(--sans);font-size:.68rem;letter-spacing:.02em;color:#cfe3da;font-weight:500;margin-top:-4px}
 nav ul{display:flex;gap:4px;list-style:none}
 nav a{display:block;padding:8px 12px;border-radius:20px;font-size:.95rem;font-weight:500}
